@@ -6,7 +6,7 @@ function WeatherApp() {
   const [forecast, setForecast] = useState([]);
   const [error, setError] = useState("");
 
-  const API_KEY = "f8ccd1d7679638d33fc838a07be1512d"; // Replace with your OpenWeather API key
+  const API_KEY = "API_KEY_HERE"; // Replace with your OpenWeather API key
 
   useEffect(() => {
     fetchWeather();
